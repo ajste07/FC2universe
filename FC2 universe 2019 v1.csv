@@ -1,12 +1,10 @@
-FC2 2019 Universe v1,,,,,,
+FCII Universe,,,,,,
 SEC,East,West,,,,
 Big Ten,East,West,,,,
-Pac-12,North,South,,,,
+Pac 12,North,South,,,,
 Big 12,North,South,,,,
 ACC,Atlantic,Coastal,,,,
-American,East,West,,,,
-# Team format:,Conference,Division,Name,Abbr,Prestige,Rival
-# SEC,,,,,,
+AAC,East,West,,,,
 TEAM,SEC,East,Florida,UF,82,LSU
 TEAM,SEC,East,Kentucky,UK,70,MSST
 TEAM,SEC,East,Georgia,UGA,98,AUB
@@ -21,7 +19,6 @@ TEAM,SEC,West,Mississippi State,MSST,62,UK
 TEAM,SEC,West,LSU,LSU,83,UF
 TEAM,SEC,West,Arkansas,ARK,68,MIZ
 TEAM,SEC,West,Texas A&M,TAMU,83,SCAR
-# Big Ten,,,,,,
 TEAM,Big Ten,East,Ohio State,OSU,98,NEB
 TEAM,Big Ten,East,Michigan,MICH,98,WISC
 TEAM,Big Ten,East,Michigan State,MSU,72,NW
@@ -36,22 +33,20 @@ TEAM,Big Ten,West,Iowa,IOWA,78,PSU
 TEAM,Big Ten,West,Wisconsin,WISC,81,MICH
 TEAM,Big Ten,West,Minnesota,MINN,62,UMD
 TEAM,Big Ten,West,Nebraska,NEB,82,OSU
-# Pac-12,,,,,,
-TEAM,Pac-12,North,Oregon,UO,88,UTAH
-TEAM,Pac-12,North,Oregon State,ORST,52,ASU
-TEAM,Pac-12,North,Washington,UW,81,COLO
-TEAM,Pac-12,North,Washington State,WSU,62,ARIZ
-TEAM,Pac-12,North,California,CAL,55,USC
-TEAM,Pac-12,North,Stanford,STAN,56,UCLA
-TEAM,Pac-12,North,Boise State,BSU,75,BYU
-TEAM,Pac-12,South,USC,USC,82,CAL
-TEAM,Pac-12,South,UCLA,UCLA,73,STAN
-TEAM,Pac-12,South,Arizona,ARIZ,62,WSU
-TEAM,Pac-12,South,Arizona St,ASU,73,ORST
-TEAM,Pac-12,South,Colorado,COLO,60,UW
-TEAM,Pac-12,South,Utah,UTAH,78,UO
-TEAM,Pac-12,South,BYU,BYU,77,BSU
-# Big 12,,,,,,
+TEAM,Pac 12,North,Oregon,UO,88,UTAH
+TEAM,Pac 12,North,Oregon State,ORST,52,ASU
+TEAM,Pac 12,North,Washington,UW,81,COLO
+TEAM,Pac 12,North,Washington State,WSU,62,ARIZ
+TEAM,Pac 12,North,California,CAL,55,USC
+TEAM,Pac 12,North,Stanford,STAN,56,UCLA
+TEAM,Pac 12,North,Boise State,BSU,75,BYU
+TEAM,Pac 12,South,USC,USC,82,CAL
+TEAM,Pac 12,South,UCLA,UCLA,73,STAN
+TEAM,Pac 12,South,Arizona,ARIZ,62,WSU
+TEAM,Pac 12,South,Arizona St,ASU,73,ORST
+TEAM,Pac 12,South,Colorado,COLO,60,UW
+TEAM,Pac 12,South,Utah,UTAH,78,UO
+TEAM,Pac 12,South,BYU,BYU,77,BSU
 TEAM,Big 12,North,Kansas,KU,61,TCU
 TEAM,Big 12,North,Kansas St,KSU,68,WVU
 TEAM,Big 12,North,Iowa State,ISU,69,BAY
@@ -66,7 +61,6 @@ TEAM,Big 12,South,TCU,TCU,78,KU
 TEAM,Big 12,South,West Virginia,WVU,66,KSU
 TEAM,Big 12,South,Houston,HOU,78,LOU
 TEAM,Big 12,South,UCF,UCF,78,CIN
-# ACC,,,,,,
 TEAM,ACC,Atlantic,Clemson,CLEM,86,GT
 TEAM,ACC,Atlantic,Florida St,FSU,80,MIA
 TEAM,ACC,Atlantic,NC State,NCST,71,UNC
@@ -81,7 +75,6 @@ TEAM,ACC,Coastal,Duke,DUKE,64,WF
 TEAM,ACC,Coastal,Virginia,UVA,73,ND
 TEAM,ACC,Coastal,Virginia Tech,VT,71,BC
 TEAM,ACC,Coastal,Pittsburgh,PITT,72,SYR
-# American,,,,,,
 TEAM,American,East,Temple,TEM,53,TUL
 TEAM,American,East,UConn,CONN,45,RICE
 TEAM,American,East,South Florida,USF,62,SMU
@@ -96,5 +89,4 @@ TEAM,American,West,SMU,SMU,76,USF
 TEAM,American,West,Tulsa,TLSA,48,ECU
 TEAM,American,West,Rice,RICE,65,CONN
 TEAM,American,West,North Texas,UNT,58,FAU
-,,,,,,
 END_FILE,,,,,,
