@@ -14,7 +14,7 @@ TEAM,Southeastern,East,South Carolina,SCAR,72,TAMU
 TEAM,Southeastern,East,Tennessee,TENN,83,ALA
 TEAM,Southeastern,East,Vanderbilt,VAN,68,MISS
 TEAM,Southeastern,East,Missouri,MIZ,71,ARK
-TEAM,Southeastern,West,Alabama,ALA,95,TEN
+TEAM,Southeastern,West,Alabama,ALA,95,TENN
 TEAM,Southeastern,West,Auburn,AUB,79,UGA
 TEAM,Southeastern,West,Ole Miss,MISS,77,VAN
 TEAM,Southeastern,West,Mississippi State,MSST,62,UK
@@ -36,7 +36,7 @@ TEAM,Big Ten,West,Iowa,IOWA,78,PSU
 TEAM,Big Ten,West,Wisconsin,WISC,81,MICH
 TEAM,Big Ten,West,Minnesota,MINN,62,UMD
 TEAM,Big Ten,West,Nebraska,NEB,82,OSU
-# Pac 12,,,,,,
+# Pac-12,,,,,,
 TEAM,Pac-12,North,Oregon,UO,88,UTAH
 TEAM,Pac-12,North,Oregon State,ORST,52,ASU
 TEAM,Pac-12,North,Washington,UW,81,COLO
