@@ -1,24 +1,24 @@
-FCIIuniverse,,,,,,
-SEC,East,West,,,,
+FC2 Universe,,,,,,
+Southeastern,East,West,,,,
 Big Ten,East,West,,,,
-Pac 12,North,South,,,,
+Pac-12,North,South,,,,
 Big 12,North,South,,,,
-ACC,Atlantic,Coastal,,,,
-AAC,East,West,,,,
-TEAM,SEC,East,Florida,UF,82,LSU
-TEAM,SEC,East,Kentucky,UK,70,MSST
-TEAM,SEC,East,Georgia,UGA,98,AUB
-TEAM,SEC,East,South Carolina,SCAR,72,TAMU
-TEAM,SEC,East,Tennessee,TENN,83,ALA
-TEAM,SEC,East,Vanderbilt,VAN,68,MISS
-TEAM,SEC,East,Missouri,MIZ,71,ARK
-TEAM,SEC,West,Alabama,ALA,95,TENN
-TEAM,SEC,West,Auburn,AUB,79,UGA
-TEAM,SEC,West,Ole Miss,MISS,77,VAN
-TEAM,SEC,West,Mississippi State,MSST,62,UK
-TEAM,SEC,West,LSU,LSU,83,UF
-TEAM,SEC,West,Arkansas,ARK,68,MIZ
-TEAM,SEC,West,Texas A&M,TAMU,83,SCAR
+Atlantic Coast,Atlantic,Coastal,,,,
+American,East,West,,,,
+TEAM,Southeastern,East,Florida,UF,82,LSU
+TEAM,Southeastern,East,Kentucky,UK,70,MSST
+TEAM,Southeastern,East,Georgia,UGA,98,AUB
+TEAM,Southeastern,East,South Carolina,SCAR,72,TAMU
+TEAM,Southeastern,East,Tennessee,TENN,83,ALA
+TEAM,Southeastern,East,Vanderbilt,VAN,68,MISS
+TEAM,Southeastern,East,Missouri,MIZ,71,ARK
+TEAM,Southeastern,West,Alabama,ALA,95,TENN
+TEAM,Southeastern,West,Auburn,AUB,79,UGA
+TEAM,Southeastern,West,Ole Miss,MISS,77,VAN
+TEAM,Southeastern,West,Mississippi State,MSST,62,UK
+TEAM,Southeastern,West,LSU,LSU,83,UF
+TEAM,Southeastern,West,Arkansas,ARK,68,MIZ
+TEAM,Southeastern,West,Texas A&M,TAMU,83,SCAR
 TEAM,Big Ten,East,Ohio State,OSU,98,NEB
 TEAM,Big Ten,East,Michigan,MICH,98,WISC
 TEAM,Big Ten,East,Michigan State,MSU,72,NW
@@ -33,25 +33,25 @@ TEAM,Big Ten,West,Iowa,IOWA,78,PSU
 TEAM,Big Ten,West,Wisconsin,WISC,81,MICH
 TEAM,Big Ten,West,Minnesota,MINN,62,UMD
 TEAM,Big Ten,West,Nebraska,NEB,82,OSU
-TEAM,Pac 12,North,Oregon,UO,88,UTAH
-TEAM,Pac 12,North,Oregon State,ORST,52,ASU
-TEAM,Pac 12,North,Washington,UW,81,COLO
-TEAM,Pac 12,North,Washington State,WSU,62,ARIZ
-TEAM,Pac 12,North,California,CAL,55,USC
-TEAM,Pac 12,North,Stanford,STAN,56,UCLA
-TEAM,Pac 12,North,Boise State,BSU,75,BYU
-TEAM,Pac 12,South,USC,USC,82,CAL
-TEAM,Pac 12,South,UCLA,UCLA,73,STAN
-TEAM,Pac 12,South,Arizona,ARIZ,62,WSU
-TEAM,Pac 12,South,Arizona St,ASU,73,ORST
-TEAM,Pac 12,South,Colorado,COLO,60,UW
-TEAM,Pac 12,South,Utah,UTAH,78,UO
-TEAM,Pac 12,South,BYU,BYU,77,BSU
+TEAM,Pac-12,North,Oregon,UO,88,UTAH
+TEAM,Pac-12,North,Oregon State,ORST,52,ASU
+TEAM,Pac-12,North,Washington,UW,81,COLO
+TEAM,Pac-12,North,Washington State,WSU,62,ARIZ
+TEAM,Pac-12,North,California,CAL,55,USC
+TEAM,Pac-12,North,Stanford,STAN,56,UCLA
+TEAM,Pac-12,North,Boise State,BSU,75,BYU
+TEAM,Pac-12,South,USC,USC,82,CAL
+TEAM,Pac-12,South,UCLA,UCLA,73,STAN
+TEAM,Pac-12,South,Arizona,ARIZ,62,WSU
+TEAM,Pac-12,South,Arizona State,ASU,73,ORST
+TEAM,Pac-12,South,Colorado,COLO,60,UW
+TEAM,Pac-12,South,Utah,UTAH,78,UO
+TEAM,Pac-12,South,BYU,BYU,77,BSU
 TEAM,Big 12,North,Kansas,KU,61,TCU
-TEAM,Big 12,North,Kansas St,KSU,68,WVU
+TEAM,Big 12,North,Kansas State,KSU,68,WVU
 TEAM,Big 12,North,Iowa State,ISU,69,BAY
 TEAM,Big 12,North,Oklahoma,OU,89,TEX
-TEAM,Big 12,North,Oklahoma St,OKST,68,TTU
+TEAM,Big 12,North,Oklahoma State,OKST,68,TTU
 TEAM,Big 12,North,Cincinnati,CIN,78,UCF
 TEAM,Big 12,North,Louisville,LOU,77,HOU
 TEAM,Big 12,South,Texas,TEX,92,OU
@@ -61,31 +61,32 @@ TEAM,Big 12,South,TCU,TCU,78,KU
 TEAM,Big 12,South,West Virginia,WVU,66,KSU
 TEAM,Big 12,South,Houston,HOU,78,LOU
 TEAM,Big 12,South,UCF,UCF,78,CIN
-TEAM,ACC,Atlantic,Clemson,CLEM,86,GT
-TEAM,ACC,Atlantic,Florida St,FSU,80,MIA
-TEAM,ACC,Atlantic,NC State,NCST,71,UNC
-TEAM,ACC,Atlantic,Wake Forest,WF,63,DUKE
-TEAM,ACC,Atlantic,Boston College,BC,63,VT
-TEAM,ACC,Atlantic,Syracuse,SYR,62,PITT
-TEAM,ACC,Atlantic,Notre Dame,ND,89,UVA
-TEAM,ACC,Coastal,Georgia Tech,GT,64,CLEM
-TEAM,ACC,Coastal,Miami,MIA,78,FSU
-TEAM,ACC,Coastal,UNC,UNC,82,NCST
-TEAM,ACC,Coastal,Duke,DUKE,64,WF
-TEAM,ACC,Coastal,Virginia,UVA,73,ND
-TEAM,ACC,Coastal,Virginia Tech,VT,71,BC
-TEAM,ACC,Coastal,Pittsburgh,PITT,72,SYR
-TEAM,AAC,East,Temple,TEM,53,TUL
-TEAM,AAC,East,UConn,CONN,45,RICE
-TEAM,AAC,East,South Florida,USF,62,SMU
-TEAM,AAC,East,East Carolina,ECU,63,TLSA
-TEAM,AAC,East,Army,ARMY,56,NAVY
-TEAM,AAC,East,Florida Atlantic,FAU,48,UNT
-TEAM,AAC,East,UAB,UAB,53,MEM
-TEAM,AAC,West,Navy,NAVY,53,ARMY
-TEAM,AAC,West,Memphis,MEM,67,UAB
-TEAM,AAC,West,Tulane,TUL,77,TEM
-TEAM,AAC,West,SMU,SMU,76,USF
-TEAM,AAC,West,Tulsa,TLSA,48,ECU
-TEAM,AAC,West,Rice,RICE,65,CONN
-TEAM,AAC,West,North Texas,UNT,58,FAU
+TEAM,Atlantic Coast,Atlantic,Clemson,CLEM,86,GT
+TEAM,Atlantic Coast,Atlantic,Florida State,FSU,80,MIA
+TEAM,Atlantic Coast,Atlantic,NC State,NCST,71,UNC
+TEAM,Atlantic Coast,Atlantic,Wake Forest,WF,63,DUKE
+TEAM,Atlantic Coast,Atlantic,Boston College,BC,63,VT
+TEAM,Atlantic Coast,Atlantic,Syracuse,SYR,62,PITT
+TEAM,Atlantic Coast,Atlantic,Notre Dame,ND,89,UVA
+TEAM,Atlantic Coast,Coastal,Georgia Tech,GT,64,CLEM
+TEAM,Atlantic Coast,Coastal,Miami,MIA,78,FSU
+TEAM,Atlantic Coast,Coastal,UNC,UNC,82,NCST
+TEAM,Atlantic Coast,Coastal,Duke,DUKE,64,WF
+TEAM,Atlantic Coast,Coastal,Virginia,UVA,73,ND
+TEAM,Atlantic Coast,Coastal,Virginia Tech,VT,71,BC
+TEAM,Atlantic Coast,Coastal,Pittsburgh,PITT,72,SYR
+TEAM,American,East,Temple,TEM,53,TUL
+TEAM,American,East,UConn,CONN,45,RICE
+TEAM,American,East,South Florida,USF,62,SMU
+TEAM,American,East,East Carolina,ECU,63,TLSA
+TEAM,American,East,Army,ARMY,56,NAVY
+TEAM,American,East,Florida Atlantic,FAU,48,UNT
+TEAM,American,East,UAB,UAB,53,MEM
+TEAM,American,West,Navy,NAVY,53,ARMY
+TEAM,American,West,Memphis,MEM,67,UAB
+TEAM,American,West,Tulane,TUL,77,TEM
+TEAM,American,West,SMU,SMU,76,USF
+TEAM,American,West,Tulsa,TLSA,48,ECU
+TEAM,American,West,Rice,RICE,65,CONN
+TEAM,American,West,North Texas,UNT,58,FAU
+END_FILE,,,,,,
