@@ -1,4 +1,4 @@
-FCII Universe,,,,,,
+FCIIuniverse,,,,,,
 SEC,East,West,,,,
 Big Ten,East,West,,,,
 Pac 12,North,South,,,,
@@ -75,18 +75,17 @@ TEAM,ACC,Coastal,Duke,DUKE,64,WF
 TEAM,ACC,Coastal,Virginia,UVA,73,ND
 TEAM,ACC,Coastal,Virginia Tech,VT,71,BC
 TEAM,ACC,Coastal,Pittsburgh,PITT,72,SYR
-TEAM,American,East,Temple,TEM,53,TUL
-TEAM,American,East,UConn,CONN,45,RICE
-TEAM,American,East,South Florida,USF,62,SMU
-TEAM,American,East,East Carolina,ECU,63,TLSA
-TEAM,American,East,Army,ARMY,56,NAVY
-TEAM,American,East,Florida Atlantic,FAU,48,UNT
-TEAM,American,East,UAB,UAB,53,MEM
-TEAM,American,West,Navy,NAVY,53,ARMY
-TEAM,American,West,Memphis,MEM,67,UAB
-TEAM,American,West,Tulane,TUL,77,TEM
-TEAM,American,West,SMU,SMU,76,USF
-TEAM,American,West,Tulsa,TLSA,48,ECU
-TEAM,American,West,Rice,RICE,65,CONN
-TEAM,American,West,North Texas,UNT,58,FAU
-END_FILE,,,,,,
+TEAM,AAC,East,Temple,TEM,53,TUL
+TEAM,AAC,East,UConn,CONN,45,RICE
+TEAM,AAC,East,South Florida,USF,62,SMU
+TEAM,AAC,East,East Carolina,ECU,63,TLSA
+TEAM,AAC,East,Army,ARMY,56,NAVY
+TEAM,AAC,East,Florida Atlantic,FAU,48,UNT
+TEAM,AAC,East,UAB,UAB,53,MEM
+TEAM,AAC,West,Navy,NAVY,53,ARMY
+TEAM,AAC,West,Memphis,MEM,67,UAB
+TEAM,AAC,West,Tulane,TUL,77,TEM
+TEAM,AAC,West,SMU,SMU,76,USF
+TEAM,AAC,West,Tulsa,TLSA,48,ECU
+TEAM,AAC,West,Rice,RICE,65,CONN
+TEAM,AAC,West,North Texas,UNT,58,FAU
