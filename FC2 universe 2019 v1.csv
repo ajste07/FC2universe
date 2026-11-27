@@ -1,26 +1,26 @@
 FC2 2019 Universe v1,,,,,,
-Southeastern,East,West,,,,
+SEC,East,West,,,,
 Big Ten,East,West,,,,
 Pac-12,North,South,,,,
 Big 12,North,South,,,,
-Atlantic Coast,Atlantic,Coastal,,,,
+ACC,Atlantic,Coastal,,,,
 American,East,West,,,,
 # Team format:,Conference,Division,Name,Abbr,Prestige,Rival
-# Southeastern,,,,,,
-TEAM,Southeastern,East,Florida,UF,82,LSU
-TEAM,Southeastern,East,Kentucky,UK,70,MSST
-TEAM,Southeastern,East,Georgia,UGA,98,AUB
-TEAM,Southeastern,East,South Carolina,SCAR,72,TAMU
-TEAM,Southeastern,East,Tennessee,TENN,83,ALA
-TEAM,Southeastern,East,Vanderbilt,VAN,68,MISS
-TEAM,Southeastern,East,Missouri,MIZ,71,ARK
-TEAM,Southeastern,West,Alabama,ALA,95,TENN
-TEAM,Southeastern,West,Auburn,AUB,79,UGA
-TEAM,Southeastern,West,Ole Miss,MISS,77,VAN
-TEAM,Southeastern,West,Mississippi State,MSST,62,UK
-TEAM,Southeastern,West,LSU,LSU,83,UF
-TEAM,Southeastern,West,Arkansas,ARK,68,MIZ
-TEAM,Southeastern,West,Texas A&M,TAMU,83,SCAR
+# SEC,,,,,,
+TEAM,SEC,East,Florida,UF,82,LSU
+TEAM,SEC,East,Kentucky,UK,70,MSST
+TEAM,SEC,East,Georgia,UGA,98,AUB
+TEAM,SEC,East,South Carolina,SCAR,72,TAMU
+TEAM,SEC,East,Tennessee,TENN,83,ALA
+TEAM,SEC,East,Vanderbilt,VAN,68,MISS
+TEAM,SEC,East,Missouri,MIZ,71,ARK
+TEAM,SEC,West,Alabama,ALA,95,TENN
+TEAM,SEC,West,Auburn,AUB,79,UGA
+TEAM,SEC,West,Ole Miss,MISS,77,VAN
+TEAM,SEC,West,Mississippi State,MSST,62,UK
+TEAM,SEC,West,LSU,LSU,83,UF
+TEAM,SEC,West,Arkansas,ARK,68,MIZ
+TEAM,SEC,West,Texas A&M,TAMU,83,SCAR
 # Big Ten,,,,,,
 TEAM,Big Ten,East,Ohio State,OSU,98,NEB
 TEAM,Big Ten,East,Michigan,MICH,98,WISC
@@ -66,21 +66,21 @@ TEAM,Big 12,South,TCU,TCU,78,KU
 TEAM,Big 12,South,West Virginia,WVU,66,KSU
 TEAM,Big 12,South,Houston,HOU,78,LOU
 TEAM,Big 12,South,UCF,UCF,78,CIN
-# Atlantic Coast,,,,,,
-TEAM,Atlantic Coast,Atlantic,Clemson,CLEM,86,GT
-TEAM,Atlantic Coast,Atlantic,Florida St,FSU,80,MIA
-TEAM,Atlantic Coast,Atlantic,NC State,NCST,71,UNC
-TEAM,Atlantic Coast,Atlantic,Wake Forest,WF,63,DUKE
-TEAM,Atlantic Coast,Atlantic,Boston College,BC,63,VT
-TEAM,Atlantic Coast,Atlantic,Syracuse,SYR,62,PITT
-TEAM,Atlantic Coast,Atlantic,Notre Dame,ND,89,UVA
-TEAM,Atlantic Coast,Coastal,Georgia Tech,GT,64,CLEM
-TEAM,Atlantic Coast,Coastal,Miami,MIA,78,FSU
-TEAM,Atlantic Coast,Coastal,UNC,UNC,82,NCST
-TEAM,Atlantic Coast,Coastal,Duke,DUKE,64,WF
-TEAM,Atlantic Coast,Coastal,Virginia,UVA,73,ND
-TEAM,Atlantic Coast,Coastal,Virginia Tech,VT,71,BC
-TEAM,Atlantic Coast,Coastal,Pittsburgh,PITT,72,SYR
+# ACC,,,,,,
+TEAM,ACC,Atlantic,Clemson,CLEM,86,GT
+TEAM,ACC,Atlantic,Florida St,FSU,80,MIA
+TEAM,ACC,Atlantic,NC State,NCST,71,UNC
+TEAM,ACC,Atlantic,Wake Forest,WF,63,DUKE
+TEAM,ACC,Atlantic,Boston College,BC,63,VT
+TEAM,ACC,Atlantic,Syracuse,SYR,62,PITT
+TEAM,ACC,Atlantic,Notre Dame,ND,89,UVA
+TEAM,ACC,Coastal,Georgia Tech,GT,64,CLEM
+TEAM,ACC,Coastal,Miami,MIA,78,FSU
+TEAM,ACC,Coastal,UNC,UNC,82,NCST
+TEAM,ACC,Coastal,Duke,DUKE,64,WF
+TEAM,ACC,Coastal,Virginia,UVA,73,ND
+TEAM,ACC,Coastal,Virginia Tech,VT,71,BC
+TEAM,ACC,Coastal,Pittsburgh,PITT,72,SYR
 # American,,,,,,
 TEAM,American,East,Temple,TEM,53,TUL
 TEAM,American,East,UConn,CONN,45,RICE
