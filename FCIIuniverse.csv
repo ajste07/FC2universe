@@ -5,6 +5,8 @@ Pac-12,North,South,,,,
 Big 12,North,South,,,,
 Atlantic Coast,Atlantic,Coastal,,,,
 American,East,West,,,,
+# Team format:,Conference,Division,Name,Abbr,Prestige,Rival
+# SEC,,,,,,
 TEAM,Southeastern,East,Florida,UF,82,LSU
 TEAM,Southeastern,East,Kentucky,UK,70,MSST
 TEAM,Southeastern,East,Georgia,UGA,98,AUB
@@ -19,6 +21,7 @@ TEAM,Southeastern,West,Mississippi State,MSST,62,UK
 TEAM,Southeastern,West,LSU,LSU,83,UF
 TEAM,Southeastern,West,Arkansas,ARK,68,MIZ
 TEAM,Southeastern,West,Texas A&M,TAMU,83,SCAR
+# Big Ten,,,,,,
 TEAM,Big Ten,East,Ohio State,OSU,98,NEB
 TEAM,Big Ten,East,Michigan,MICH,98,WISC
 TEAM,Big Ten,East,Michigan State,MSU,72,NW
@@ -33,6 +36,7 @@ TEAM,Big Ten,West,Iowa,IOWA,78,PSU
 TEAM,Big Ten,West,Wisconsin,WISC,81,MICH
 TEAM,Big Ten,West,Minnesota,MINN,62,UMD
 TEAM,Big Ten,West,Nebraska,NEB,82,OSU
+# Pac-12,,,,,,
 TEAM,Pac-12,North,Oregon,UO,88,UTAH
 TEAM,Pac-12,North,Oregon State,ORST,52,ASU
 TEAM,Pac-12,North,Washington,UW,81,COLO
@@ -47,6 +51,7 @@ TEAM,Pac-12,South,Arizona State,ASU,73,ORST
 TEAM,Pac-12,South,Colorado,COLO,60,UW
 TEAM,Pac-12,South,Utah,UTAH,78,UO
 TEAM,Pac-12,South,BYU,BYU,77,BSU
+# Big 12,,,,,,
 TEAM,Big 12,North,Kansas,KU,61,TCU
 TEAM,Big 12,North,Kansas State,KSU,68,WVU
 TEAM,Big 12,North,Iowa State,ISU,69,BAY
@@ -61,20 +66,22 @@ TEAM,Big 12,South,TCU,TCU,78,KU
 TEAM,Big 12,South,West Virginia,WVU,66,KSU
 TEAM,Big 12,South,Houston,HOU,78,LOU
 TEAM,Big 12,South,UCF,UCF,78,CIN
+# ACC,,,,,,
 TEAM,Atlantic Coast,Atlantic,Clemson,CLEM,86,GT
 TEAM,Atlantic Coast,Atlantic,Florida State,FSU,80,MIA
-TEAM,Atlantic Coast,Atlantic,NC State,NCST,71,UNC
+TEAM,Atlantic Coast,Atlantic,NC State,NCSU,71,UNC
 TEAM,Atlantic Coast,Atlantic,Wake Forest,WF,63,DUKE
 TEAM,Atlantic Coast,Atlantic,Boston College,BC,63,VT
 TEAM,Atlantic Coast,Atlantic,Syracuse,SYR,62,PITT
 TEAM,Atlantic Coast,Atlantic,Notre Dame,ND,89,UVA
 TEAM,Atlantic Coast,Coastal,Georgia Tech,GT,64,CLEM
 TEAM,Atlantic Coast,Coastal,Miami,MIA,78,FSU
-TEAM,Atlantic Coast,Coastal,UNC,UNC,82,NCST
+TEAM,Atlantic Coast,Coastal,UNC,UNC,82,NCSU
 TEAM,Atlantic Coast,Coastal,Duke,DUKE,64,WF
 TEAM,Atlantic Coast,Coastal,Virginia,UVA,73,ND
 TEAM,Atlantic Coast,Coastal,Virginia Tech,VT,71,BC
 TEAM,Atlantic Coast,Coastal,Pittsburgh,PITT,72,SYR
+# AAC,,,,,,
 TEAM,American,East,Temple,TEM,53,TUL
 TEAM,American,East,UConn,CONN,45,RICE
 TEAM,American,East,South Florida,USF,62,SMU
@@ -89,4 +96,5 @@ TEAM,American,West,SMU,SMU,76,USF
 TEAM,American,West,Tulsa,TLSA,48,ECU
 TEAM,American,West,Rice,RICE,65,CONN
 TEAM,American,West,North Texas,UNT,58,FAU
+,,,,,,
 END_FILE,,,,,,
