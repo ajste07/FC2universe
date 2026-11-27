@@ -1,4 +1,4 @@
-FC2 Universe,,,,,,
+FC2 Universe
 Southeastern,East,West,,,,
 Big Ten,East,West,,,,
 Pac-12,North,South,,,,
@@ -96,5 +96,4 @@ TEAM,American,West,SMU,SMU,76,USF
 TEAM,American,West,Tulsa,TLSA,48,ECU
 TEAM,American,West,Rice,RICE,65,CONN
 TEAM,American,West,North Texas,UNT,58,FAU
-,,,,,,
 END_FILE,,,,,,
